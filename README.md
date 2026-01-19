@@ -8,8 +8,9 @@
 
 ---
 
-## 🏆 GitHub Trophies  
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=heeemzaaa" alt="heeemzaaa" /></a> </p>
+## 🏆 GitHub Trophies
+[![trophy](https://github-profile-trophy.vercel.app/?username=heeemzaaa)](https://github.com/heeemzaaa/github-profile-trophy)
+
 
 - 🔭 I’m currently working on [01-Blog](https://github.com/heeemzaaa/01blog)
 
